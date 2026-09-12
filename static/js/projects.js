@@ -3,15 +3,15 @@ const projectsData = [
     kicker: 'Agentic ops · 2025',
     title: 'Organisational Agents',
     summary: 'Developed a multi-agent system using Python and the `smolagents` framework to automate and unify productivity workflows across Notion and email.',
-    result: 'Engineered a `CodeAgent` to interpret natural language and execute tasks through custom tools.',
-    tech: ['Python', 'smolagents', 'Groq', 'Notion API'],
+    result: 'Engineered a CodeAgent with Notion task management and automated email-to-task workflows using Groq and Llama 3.3.',
+    tech: ['Python', 'smolagents', 'Groq', 'Llama 3.3', 'Notion API'],
     link: 'https://github.com/hriteshMaikap/organisational-agents'
   },
   {
     kicker: 'Speech systems · 2025',
     title: 'Marathi ASR',
     summary: 'Fine-tuned a Wav2Vec2-BERT model for Automatic Speech Recognition (ASR) on a custom Marathi dataset, managing the full MLOps pipeline.',
-    result: 'Versioned and deployed dataset, tokenizer, and final model to Hugging Face Hub for public reuse.',
+    result: 'Built the data-quality and MLOps pipeline, then versioned and deployed the dataset, tokenizer and model to Hugging Face Hub.',
     tech: ['PyTorch', 'Transformers', 'HF Hub', 'Datasets'],
     link: 'https://huggingface.co/hriteshMaikap'
   },

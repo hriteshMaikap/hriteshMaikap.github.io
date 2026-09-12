@@ -3,14 +3,26 @@ export function initializeJourney() {
   const journeyData = [
     {
       company: 'Siemens DISW',
-      role: 'AI Intern',
-      date: 'Jun 2025 — Present',
-      description: 'Shaping agentic copilots and RAG platforms on Azure while building the validation harnesses that keep them honest.',
-      tags: ['Azure AI', 'Agentic', 'Validation'],
+      role: 'Associate AI Consultant',
+      date: 'Jul 2026 — Present',
+      description: 'Scaling the AI Copilot for Teamcenter Pipeline Designer toward broader customer rollout, with a focus on maintainability and feature depth.',
+      tags: ['Azure', 'CI/CD', 'Evaluation'],
       highlights: [
-        'Productionised serverless backends with Azure Functions, AI Search, and storage orchestration.',
-        'Rolled internal playbooks that cut new pilot timelines by 35%.',
-        'Designed scenario-based test benches for frontier LLM rollouts.'
+        'Building CI/CD workflows with custom DeepEval test suites and Arize observability.',
+        'Deepening production-grade agentic capabilities for enterprise users.',
+        'Moving toward a unified release-and-monitoring workflow.'
+      ]
+    },
+    {
+      company: 'Siemens DISW',
+      role: 'AI Engineer Intern',
+      date: 'Jun 2025 — Jun 2026',
+      description: 'Designed production RAG, artifact-sync and multi-agent systems for the Teamcenter Pipeline Designer copilot on Azure.',
+      tags: ['RAG', 'LangGraph', 'Azure AI Search'],
+      highlights: [
+        'Built a multi-tenant artifact-sync platform serving 20+ pilot users across 30–40 GB of enterprise data.',
+        'Designed a LangChain + LangGraph copilot that reduced task time by an estimated 80–95% (up to 14×).',
+        'Led pilot testing, stakeholder alignment and successful deployment end-to-end.'
       ]
     },
     {
@@ -27,7 +39,7 @@ export function initializeJourney() {
     },
     {
       company: 'VIT Pune',
-      role: 'B.E. AI & DS',
+      role: 'B.E. AI & DS · 9.4 CGPA',
       date: '2022 — 2026',
       description: 'High-agency undergrad experience: research, hackathons, and community work that keep me experimenting.',
       tags: ['Research', 'Hackathons', 'Leadership'],

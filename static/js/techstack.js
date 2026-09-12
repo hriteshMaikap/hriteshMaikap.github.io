@@ -7,6 +7,9 @@ export function initializeTechStack() {
         { name: 'PyTorch', slug: 'pytorch' },
         { name: 'Hugging Face', slug: 'huggingface' },
         { name: 'LangChain', slug: 'langchain' },
+        { name: 'LangGraph', slug: 'langgraph' },
+        { name: 'DeepEval', slug: 'deepeval' },
+        { name: 'MCP', slug: 'modelcontextprotocol' },
         { name: 'Python', slug: 'python' },
         { name: 'Meta Llama', slug: 'meta' }
       ]
@@ -27,6 +30,9 @@ export function initializeTechStack() {
       category: 'Cloud & Infra',
       items: [
         { name: 'Azure', slug: 'azure', color: '007ACC', localImage: '/static/images/azure logo.png' },
+        { name: 'Azure AI Search', slug: 'microsoftazure' },
+        { name: 'Azure Functions', slug: 'azurefunctions' },
+        { name: 'Cosmos DB', slug: 'azurecosmosdb' },
         { name: 'Docker', slug: 'docker' },
         { name: 'GitHub Actions', slug: 'githubactions' },
         { name: 'Google Earth Engine', slug: 'googleearth' }

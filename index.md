@@ -38,9 +38,9 @@ title: Home
         <p class="hero-eyebrow">THE ENGINEER</p>
         <h2 class="hero-title">Building Systems.</h2>
         <p class="hero-text">
-          AI Engineer learning and building systems that can be scaled and maintained. I also have a knack for tradtional ML (SVM rules) and neural nets. 
+          Associate AI Consultant at Siemens DISW, building production conversational AI and agentic systems that can be scaled and maintained. I also work across traditional ML and neural networks.
           <br><br>
-          Currently leveling up from junior roles, shipping end-to-end projects that bridge research, prototype and production.
+          I ship end-to-end systems across research, prototype and production—with a focus on RAG, evaluation, observability and Azure delivery.
         </p>
       </div>
       <div class="hero-tags">
@@ -120,7 +120,7 @@ title: Home
       <h2>The toolset I reach for daily</h2>
     </div>
     <p class="section-copy">
-      My personal arsenal that helps me bring my ideas to life. I would say I have decent experience in these, so much so that you won't have to hold my finger at every single step. :P
+      The tools I use to build, evaluate and operate reliable AI systems in production.
     </p>
   </header>
 
