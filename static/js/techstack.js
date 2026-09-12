@@ -6,8 +6,8 @@ export function initializeTechStack() {
       items: [
         { name: 'PyTorch', slug: 'pytorch' },
         { name: 'Hugging Face', slug: 'huggingface' },
-        { name: 'LangChain', slug: 'langchain' },
-        { name: 'LangGraph', slug: 'langgraph' },
+        { name: 'LangChain', slug: 'langchain', localImage: '/static/images/langchain.png' },
+        { name: 'LangGraph', slug: 'langgraph', localImage: '/static/images/langgraph.png' },
         { name: 'DeepEval', slug: 'deepeval' },
         { name: 'MCP', slug: 'modelcontextprotocol' },
         { name: 'Python', slug: 'python' },
@@ -30,9 +30,9 @@ export function initializeTechStack() {
       category: 'Cloud & Infra',
       items: [
         { name: 'Azure', slug: 'azure', color: '007ACC', localImage: '/static/images/azure logo.png' },
-        { name: 'Azure AI Search', slug: 'microsoftazure' },
-        { name: 'Azure Functions', slug: 'azurefunctions' },
-        { name: 'Cosmos DB', slug: 'azurecosmosdb' },
+        { name: 'Azure AI Search', slug: 'azure-ai-search', localImage: '/static/images/azure-ai-search.svg' },
+        { name: 'Azure Functions', slug: 'azurefunctions', localImage: '/static/images/azure-functions.svg' },
+        { name: 'Cosmos DB', slug: 'azurecosmosdb', localImage: '/static/images/azure-cosmos-db.svg' },
         { name: 'Docker', slug: 'docker' },
         { name: 'GitHub Actions', slug: 'githubactions' },
         { name: 'Google Earth Engine', slug: 'googleearth' }
