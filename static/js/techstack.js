@@ -8,7 +8,7 @@ export function initializeTechStack() {
         { name: 'Hugging Face', slug: 'huggingface' },
         { name: 'LangChain', slug: 'langchain', localImage: '/static/images/langchain.png' },
         { name: 'LangGraph', slug: 'langgraph', localImage: '/static/images/langgraph.png' },
-        { name: 'DeepEval', slug: 'deepeval' },
+        { name: 'DeepEval', slug: 'deepeval', localImage: '/static/images/deepeval.svg' },
         { name: 'MCP', slug: 'modelcontextprotocol' },
         { name: 'Python', slug: 'python' },
         { name: 'Meta Llama', slug: 'meta' }
