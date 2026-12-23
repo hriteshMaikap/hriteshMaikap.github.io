@@ -5,24 +5,25 @@ export function initializeJourney() {
       company: 'Siemens DISW',
       role: 'Associate AI Consultant',
       date: 'Jul 2026 — Present',
-      description: 'Scaling the AI Copilot for Teamcenter Pipeline Designer toward broader customer rollout, with a focus on maintainability and feature depth.',
-      tags: ['Azure', 'CI/CD', 'Evaluation'],
+      description: 'Own the multi-agent AI assistant for Teamcenter Pipeline Designer, which turns plain-language requests into working pipelines.',
+      tags: ['Multi-Agent', 'LangGraph', 'Evaluation', 'CI/CD'],
       highlights: [
-        'Building CI/CD workflows with custom DeepEval test suites and Arize observability.',
-        'Deepening production-grade agentic capabilities for enterprise users.',
-        'Moving toward a unified release-and-monitoring workflow.'
+        'Live with 10 subject matter experts continuously testing the system, with at least 30% effort reduction.',
+        'Designed efficient tools and specialised sub-agents under a LangGraph supervisor, reaching 90% accuracy on 100+ real-life test cases.',
+        'Built LLM evaluation into CI/CD with DeepEval, with Arize for monitoring, and routed work across models to cut cost and latency.',
+        'Prototyped a cloud platform where teams can create agents and workflows and connect MCP servers.'
       ]
     },
     {
       company: 'Siemens DISW',
       role: 'AI Engineer Intern',
       date: 'Jun 2025 — Jun 2026',
-      description: 'Designed production RAG, artifact-sync and multi-agent systems for the Teamcenter Pipeline Designer copilot on Azure.',
+      description: 'Developed the Pipeline Designer AI assistant from the ground up on Azure.',
       tags: ['RAG', 'LangGraph', 'Azure AI Search'],
       highlights: [
-        'Built a multi-tenant artifact-sync platform serving 20+ pilot users across 30–40 GB of enterprise data.',
-        'Designed a LangChain + LangGraph copilot that reduced task time by an estimated 80–95% (up to 14×).',
-        'Led pilot testing, stakeholder alignment and successful deployment end-to-end.'
+        'Built a streaming REST API on Azure Functions with stateful conversations in Cosmos DB.',
+        'Built the RAG pipeline on Azure AI Search with per-user isolation, change detection and automatic updates across 30–40 GB of data.',
+        'Designed the search index around the nature of the data, combining hybrid search with semantic re-ranking.'
       ]
     },
     {
@@ -34,7 +35,7 @@ export function initializeJourney() {
       highlights: [
         'Built Flask + PostgreSQL services that translate natural language into geospatial queries.',
         'Integrated LLM orchestration to automate report-ready insights.',
-        'Modularised the codebase with Agile rituals and shaved 30% off processing time.'
+        'Modularised the codebase with Agile rituals and improved performance by 20%.'
       ]
     },
     {
@@ -44,7 +45,7 @@ export function initializeJourney() {
       description: 'High-agency undergrad experience: research, hackathons, and community work that keep me experimenting.',
       tags: ['Research', 'Hackathons', 'Leadership'],
       highlights: [
-        'CGPA 9.29 with dual publications (conference + Scopus indexed).',
+        'CGPA 9.4 with three publications, two of them Scopus indexed.',
         'Top finishes across Citi Innovation Challenge and ISRO hackathons.',
         'Built communities around GenAI tooling and open-source contributions.'
       ]

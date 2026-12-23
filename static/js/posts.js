@@ -4,9 +4,8 @@ export function initializePosts() {
 }
 
 async function loadPosts() {
-  const primaryContainer = document.getElementById('posts-list');
   const featuredContainer = document.getElementById('featured-posts-list');
-  if (!primaryContainer && !featuredContainer) return;
+  if (!featuredContainer) return;
 
   try {
     const posts = await fetchPostsList();
@@ -36,7 +35,7 @@ function renderPosts(container, posts, emptyMessage) {
 
   container.innerHTML = posts.map(post => `
     <div class="post-card">
-      <h3><a href="${post.url}">${post.title}</a></h3>
+      <h3><a href="/${post.url}">${post.title}</a></h3>
       <p class="post-meta">${formatDate(post.date)}</p>
       ${post.excerpt ? `<p class="post-excerpt">${post.excerpt}</p>` : ''}
     </div>
@@ -44,17 +43,13 @@ function renderPosts(container, posts, emptyMessage) {
 }
 
 async function fetchPostsList() {
-  try {
-    const response = await fetch('/posts-index.json');
-    if (!response.ok) throw new Error('Posts index not found');
-    const data = await response.json();
-    return data.posts || [];
-  } catch (error) {
-    return [];
-  }
+  const response = await fetch('/posts-index.json');
+  if (!response.ok) throw new Error('Posts index not found');
+  const data = await response.json();
+  return data.posts || [];
 }
 
 function formatDate(dateString) {
-  const options = { year: 'numeric', month: 'long', day: 'numeric' };
+  const options = { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' };
   return new Date(dateString).toLocaleDateString('en-US', options);
 }

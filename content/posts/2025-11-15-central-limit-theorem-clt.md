@@ -22,6 +22,7 @@ Variables involved in CLT:
 - Population size: N
 - Sample size: n
 - Number of experiments: X
+
 In other words, choose samples of size n from a population of size N, repeat this X times, and record each sample mean. The distribution of those sample means tends toward normal.
 
 Example: Choose heights of 100 people (n = 100) from a population of 10,000 (N = 10,000), repeat 1,000 times (X = 1,000), and record each mean.
@@ -32,6 +33,7 @@ Example: Choose heights of 100 people (n = 100) from a population of 10,000 (N =
 - A sample size of n ≥ 30 is often “large enough” in practice.
 - The population has finite variance.
 - CLT does not require the original distribution to be normal.
+
 A common confusion: we do not plot each experiment’s mean against experiment index. We look at the distribution of sample means, i.e., the frequency of the means themselves. Plotting the sequence of means over time won’t give a bell curve.
 
 So: CLT is about distributions, not order. If you collect many sample means, their values will cluster around the population mean, and that clustering will be bell‑shaped. A histogram is a good way to see this.

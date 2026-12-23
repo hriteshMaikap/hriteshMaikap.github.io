@@ -17,13 +17,13 @@ title: Home
         </p>
       </div>
       <div class="hero-links">
-        <a href="https://x.com/HriteshMaikap" target="_blank" class="social-icon-link" title="X (Twitter)">
+        <a href="https://x.com/HriteshMaikap" target="_blank" rel="noopener" class="social-icon-link" title="X (Twitter)">
           <img src="https://cdn.simpleicons.org/x/ffffff" alt="X" />
         </a>
-        <a href="https://github.com/hriteshMaikap" target="_blank" class="social-icon-link" title="GitHub">
+        <a href="https://github.com/hriteshMaikap" target="_blank" rel="noopener" class="social-icon-link" title="GitHub">
           <img src="https://cdn.simpleicons.org/github/ffffff" alt="GitHub" />
         </a>
-        <a href="https://linkedin.com/in/hritesh-maikap-7aaa76246/" target="_blank" class="social-icon-link" title="LinkedIn">
+        <a href="https://linkedin.com/in/hritesh-maikap-7aaa76246/" target="_blank" rel="noopener" class="social-icon-link" title="LinkedIn">
           <img src="/static/images/linkedin.png" alt="LinkedIn" />
         </a>
         <a href="mailto:hriteshkumarmaikap@gmail.com" class="social-icon-link" title="Email">
@@ -38,9 +38,9 @@ title: Home
         <p class="hero-eyebrow">THE ENGINEER</p>
         <h2 class="hero-title">Building Systems.</h2>
         <p class="hero-text">
-          Associate AI Consultant at Siemens DISW, building production conversational AI and agentic systems that can be scaled and maintained. I also work across traditional ML and neural networks.
+          Associate AI Consultant at Siemens DISW, building multi-agent software and turning stakeholder vision into products that improve productivity.
           <br><br>
-          I ship end-to-end systems across research, prototype and production—with a focus on RAG, evaluation, observability and Azure delivery.
+          I drive AI end to end: development, deployment, evaluation and continuous monitoring, with a focus on RAG and Azure.
         </p>
       </div>
       <div class="hero-tags">
@@ -80,17 +80,17 @@ title: Home
       <h2>High-leverage builds I keep iterating on</h2>
     </div>
     <p class="section-copy">
-      Modular, opinionated systems ranging from multi-agent orchestrations to speech models.
-      Light-weight cards below auto-scroll, but you can drag or use the controls for a closer look.
+      Modular, opinionated systems ranging from multi-agent orchestrations to social analytics and speech models.
+      Scroll or use the arrows for a closer look.
     </p>
   </header>
 
   <div class="projects-shell">
-    <button class="scroll-btn scroll-left" id="scroll-left">←</button>
+    <button class="scroll-btn scroll-left" id="scroll-left" type="button" aria-label="Previous project">←</button>
     <div class="projects-container">
       <div class="projects-scroll" id="projects-scroll"></div>
     </div>
-    <button class="scroll-btn scroll-right" id="scroll-right">→</button>
+    <button class="scroll-btn scroll-right" id="scroll-right" type="button" aria-label="Next project">→</button>
   </div>
 </section>
 
@@ -133,7 +133,7 @@ title: Home
   <header class="section-heading">
     <div>
       <p class="section-eyebrow">Moments</p>
-      <h2>Recognitions</h2>
+      <h2>Recognitions and publications</h2>
     </div>
     <p class="section-copy">
       Milestones that validate the grind.
@@ -142,11 +142,14 @@ title: Home
 
   <div class="achievements-list">
     <ul class="achievements-ul">
-      <li><strong>ISRO National Hackathon Finalist</strong> & Problem Statement Winner ('24)</li>
+      <li><strong>ISRO Bhartiya Antariksh Hackathon '24</strong> - Top 5 Finalist &amp; Problem Statement Winner</li>
       <li><strong>Citi Campus Innovation Challenge 5.0</strong> - Top 5 Finalist (Out of 1600+ teams)</li>
-      <li><strong>COEP Mindspark Tata Motors Hackathon</strong> - Winner</li>
-      <li><strong>Code Odyssey by Consultadd- 2nd Runner Up</strong> - Gen AI Domain</li>
+      <li><strong>COEP Mindspark '25, Tata Motors Hackathon</strong> - Winner</li>
+      <li><strong>Code Odyssey by Consultadd</strong> - 2nd Runner Up, Gen AI Domain</li>
       <li><strong>Best Paper Award</strong> - "Data Analytics" at WCSC 2024</li>
+      <li><strong>Journal paper (Scopus indexed)</strong> - <a href="https://cspub-ijcisim.org/index.php/ijcisim/article/view/1208" target="_blank" rel="noopener">INSIPR: Image-Text Synthesis Pipeline for Intelligent Retrieval and Generation</a></li>
+      <li><strong>Springer (Scopus indexed)</strong> - <a href="https://link.springer.com/chapter/10.1007/978-3-031-71388-0_11" target="_blank" rel="noopener">HRIDAYA: A Cardiovascular Disease Prediction Model</a></li>
+      <li><strong>Springer</strong> - <a href="https://link.springer.com/chapter/10.1007/978-981-97-9006-7_19" target="_blank" rel="noopener">Machine Learning-Based Geospatial Flood Prediction: The Case of Brahmaputra Basin</a></li>
     </ul>
   </div>
 </section>

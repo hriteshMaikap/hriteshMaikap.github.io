@@ -34,6 +34,26 @@
   padding: 0;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
+/* Keep headings clear of the sticky nav when jumping to a section */
+.section-block {
+  scroll-margin-top: 100px;
+}
+
+/* Section headings already have their own divider */
+main > hr {
+  display: none;
+}
+
+.post-content hr {
+  border: none;
+  border-top: 1px solid var(--border-color);
+  margin: 48px 0;
+}
+
 /* === Sticky Navigation === */
 .sticky-nav {
   position: sticky;
@@ -305,8 +325,8 @@ a:hover {
 }
 
 .project-card {
-  min-width: 380px;
-  max-width: 380px;
+  flex-shrink: 0;
+  width: min(380px, 85vw);
   background: var(--bg-card);
   border: 1px solid var(--border-color);
   padding: 40px;
@@ -377,6 +397,7 @@ a:hover {
 }
 
 .scroll-btn {
+  flex-shrink: 0;
   background: var(--bg-card);
   border: 1px solid var(--border-color);
   color: var(--text-primary);
@@ -672,7 +693,7 @@ a:hover {
 }
 
 .posts-list--featured {
-  grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(340px, 100%), 1fr));
 }
 
 .post-card {
@@ -801,6 +822,32 @@ a:hover {
 
   h1 {
     font-size: 2.4rem;
+  }
+
+  .sticky-nav {
+    gap: var(--space-md);
+    padding: var(--space-sm) 20px;
+  }
+
+  .sticky-nav a {
+    font-size: 0.7rem;
+  }
+
+  .section-heading {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-md);
+  }
+
+  .journey-container {
+    padding-left: 0;
+  }
+
+  .journey-content,
+  .project-card,
+  .post-card,
+  .achievements-list {
+    padding: 28px;
   }
 
   .hero-grid {
